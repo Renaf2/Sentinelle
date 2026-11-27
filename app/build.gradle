@@ -1,0 +1,85 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+}
+
+android {
+    compileSdkVersion 36
+    namespace 'us.spotco.malwarescanner'
+
+    defaultConfig {
+        applicationId "fr.sentinelle.antivirus"
+        resValue "string", "app_name", "Sentinelle"
+        minSdkVersion 21
+        targetSdkVersion 34
+        if (System.properties.containsKey('versionCodeOverride')) {
+            versionCode System.getProperty('versionCodeOverride') as Integer
+        } else {
+            versionCode 13
+        }
+        versionName "0.9.1"
+        if (System.properties.containsKey('versionNameSuffix')) {
+            versionNameSuffix System.getProperty('versionNameSuffix')
+        }
+        resConfigs 'en', 'ar', 'bg', 'cs', 'de', 'es', 'et', 'fi', 'fr', 'gl', 'hr', 'in', 'it', 'iw', 'ja', 'pl', 'pt', 'pt-rBR', 'ro', 'ru', 'sk', 'ta', 'tr', 'uk', 'zh-rCN', 'zh-rTW'
+        // currently disabled locales due to insufficient translation: af, el
+    }
+    buildTypes {
+        debug {
+            debuggable true
+
+            // identifiant distinct pour la version de test, même nom affiché
+            applicationIdSuffix ".debug"
+
+            zipAlignEnabled true
+
+        }
+        release {
+            if (System.properties.containsKey('packageSuffix')) {
+                applicationIdSuffix System.getProperty('packageSuffix')
+                resValue "string", "app_name", "Sentinelle " + System.getProperty('packageSuffix')
+            }
+            minifyEnabled true
+            shrinkResources false // disabled to fix F-Droid's reproducible build
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+    lint {
+        abortOnError false
+    }
+    packagingOptions {
+        exclude 'org/bouncycastle/pqc/crypto/picnic/lowmcL1.bin.properties'
+        exclude 'org/bouncycastle/pqc/crypto/picnic/lowmcL3.bin.properties'
+        exclude 'org/bouncycastle/pqc/crypto/picnic/lowmcL5.bin.properties'
+        exclude 'org/bouncycastle/x509/CertPathReviewerMessages.properties'
+        exclude 'org/bouncycastle/x509/CertPathReviewerMessages_de.properties'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+        encoding 'utf-8'
+    }
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+    buildFeatures {
+        buildConfig = true
+    }
+    dependenciesInfo {
+
+        // Disables dependency metadata when building APKs.
+        includeInApk = false
+        // Disables dependency metadata when building Android App Bundles.
+        includeInBundle = false
+    }
+}
+
+dependencies {
+    implementation(libs.commons.io)
+    implementation(libs.bouncycastle.bcpg)
+    implementation(libs.guava)
+
+    implementation(libs.androidx.appcompat)
+    implementation(libs.androidx.documentfile)
+    implementation(libs.androidx.core.ktx)
+}

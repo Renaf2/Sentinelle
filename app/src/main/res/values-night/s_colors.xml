@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sBackground">#10131A</color>
+    <color name="sSurface">#1B1F2A</color>
+    <color name="sPrimary">#AFC2FF</color>
+    <color name="sOnPrimary">#0C2461</color>
+    <color name="sTonal">#2A3350</color>
+    <color name="sText">#E6E8F0</color>
+    <color name="sTextSoft">#B4BACB</color>
+    <color name="sSafe">#2E9E68</color>
+    <color name="sWarning">#C9771C</color>
+    <color name="sDanger">#D9534F</color>
+    <color name="sNeutral">#7C8498</color>
+</resources>

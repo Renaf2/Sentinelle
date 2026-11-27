@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_scam_check" translatable="false">Analyser un message ou un lien</string>
+    <string name="menu_app_audit" translatable="false">Vérifier les applications</string>
+    <string name="scam_hint" translatable="false">Collez ici le SMS, l\'e-mail ou le lien</string>
+    <string name="scam_analyze" translatable="false">Analyser</string>
+    <string name="audit_running" translatable="false">Examen des applications…</string>
+</resources>

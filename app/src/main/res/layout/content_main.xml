@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/sBackground">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:background="@color/sBackground"
+        app:contentInsetStart="16dp">
+
+        <ImageButton
+            android:id="@+id/btnSettings"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="end"
+            android:layout_marginEnd="8dp"
+            android:background="?android:attr/selectableItemBackground"
+            android:src="@drawable/s_ic_settings"
+            android:contentDescription="Réglages" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+            <ImageView
+                android:id="@+id/imgLogo"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:layout_marginEnd="10dp"
+                android:src="@drawable/s_logo"
+                android:importantForAccessibility="no" />
+            <TextView
+                android:id="@+id/txtHeader"
+                style="@style/S.Title"
+                android:fontFamily="sans-serif-medium"
+                android:textSize="24sp"
+                android:textStyle="normal"
+                android:text="Sentinelle" />
+        </LinearLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <ScrollView
+            android:id="@+id/pageHome"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout style="@style/S.Card" android:gravity="center_horizontal">
+                    <ImageView
+                        android:id="@+id/imgStatus"
+                        android:layout_width="128dp"
+                        android:layout_height="128dp"
+                        android:layout_marginBottom="12dp"
+                        android:src="@drawable/s_state_idle"
+                        android:importantForAccessibility="no" />
+                    <TextView android:id="@+id/txtStatusTitle" style="@style/S.Title" android:textSize="20sp" android:gravity="center" />
+                    <TextView android:id="@+id/txtStatusDetail" style="@style/S.Body" android:gravity="center" />
+                    <ProgressBar
+                        android:id="@+id/progressScan"
+                        style="?android:attr/progressBarStyleHorizontal"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:visibility="gone" />
+                    <Button android:id="@+id/btnScan" style="@style/S.Button" />
+                    <Button android:id="@+id/btnUpdate" style="@style/S.Link" android:text="Mettre à jour la base" />
+                    <TextView android:id="@+id/txtDatabase" style="@style/S.Body" android:textSize="12sp" android:gravity="center" />
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/cardMessage" style="@style/S.Action" android:orientation="horizontal" android:gravity="center_vertical">
+                    <ImageView android:layout_width="28dp" android:layout_height="28dp" android:layout_marginEnd="16dp" android:src="@drawable/s_ic_message" android:importantForAccessibility="no" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/S.Title" android:textSize="16sp" android:text="Vérifier un message" />
+                        <TextView style="@style/S.Body" android:text="SMS, e-mail ou lien douteux" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/cardApps" style="@style/S.Action" android:orientation="horizontal" android:gravity="center_vertical">
+                    <ImageView android:layout_width="28dp" android:layout_height="28dp" android:layout_marginEnd="16dp" android:src="@drawable/s_ic_apps" android:importantForAccessibility="no" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/S.Title" android:textSize="16sp" android:text="Mes applications" />
+                        <TextView style="@style/S.Body" android:text="Logiciels espions et accès sensibles" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout android:id="@+id/cardDevice" style="@style/S.Action" android:orientation="horizontal" android:gravity="center_vertical">
+                    <ImageView android:layout_width="28dp" android:layout_height="28dp" android:layout_marginEnd="16dp" android:src="@drawable/s_ic_device" android:importantForAccessibility="no" />
+                    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                        <TextView style="@style/S.Title" android:textSize="16sp" android:text="Mon téléphone" />
+                        <TextView style="@style/S.Body" android:text="Contrôler les réglages de sécurité" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+
+        <ScrollView
+            android:id="@+id/pageSettings"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <LinearLayout
+                    android:id="@+id/settingsList"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical" />
+                <TextView
+                    android:id="@+id/txtLogOutput"
+                    android:layout_width="match_parent"
+                    android:layout_height="320dp"
+                    android:padding="12dp"
+                    android:background="@drawable/s_card"
+                    android:textColor="@color/sTextSoft"
+                    android:textSize="12sp"
+                    android:scrollbars="vertical"
+                    android:visibility="gone" />
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+</LinearLayout>
