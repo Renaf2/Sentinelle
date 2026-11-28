@@ -57,7 +57,7 @@
     <string name="detections_none">Aucune correspondance trouvée :)</string>
     <string name="detections_found">Correspondances trouvées ! :(</string>
     <string name="confirm_lookup_title">Confirmer la recherche</string>
-    <string name="confirm_lookup_summary">Êtes-vous certain de vouloir ouvrir VirusTotal.com sur votre navigateur Internet avec le hachage suivant ?</string>
+    <string name="confirm_lookup_summary">Êtes-vous certain de vouloir ouvrir VirusTotal.com sur votre navigateur Internet avec l\'empreinte suivante ?</string>
     <string name="confirm_delete_title">Confirmer l\'effacement</string>
     <string name="confirm_delete_summary">Êtes-vous sûr de vouloir effacer le fichier suivant ?</string>
     <string name="delete_failed">Échec de l\'effacement !</string>
@@ -84,4 +84,19 @@
 \nIl faut l\'autorisation This requires granting accessibility service permission manually.
 \nThis can have a substantial performance impact on screens with large amounts of text.</string>
     <string name="app_disclaimer">Sentinelle compare vos fichiers à des menaces connues et évalue des risques. Aucune application ne protège de tout : restez prudent.</string>
+    <string name="detection_file">Fichier : %1$s</string>
+    <string name="detection_hash">Empreinte : %1$s</string>
+    <string name="detection_domain">Domaine : %1$s</string>
+    <string name="scan_done_instant">Analyse terminée en moins d\'une seconde.</string>
+    <string name="scan_done_seconds">Analyse terminée en %1$s s.</string>
+    <string name="scan_speed_note">Remarque : le débit peut être faux pour un fichier partagé.</string>
+    <string name="database_switcher_mirror">Miroir GitHub</string>
+    <string name="database_switcher_custom">Serveur personnalisé</string>
+    <string name="main_database_new_source">Serveur personnalisé défini : %s</string>
+    <string name="main_database_validate_error">Erreur lors de la vérification de la base. Contrôlez la clé de signature puis téléchargez-la à nouveau.</string>
+    <string name="database_not_loaded_link_scanner">Aucune base chargée. Mettez les bases à jour pour utiliser l\'analyseur de liens.</string>
+    <string name="link_scanner_notification_text">Le contenu de l\'écran est analysé pour détecter les liens malveillants en temps réel</string>
+    <string name="link_scanner_notification_description">Informations sur l\'analyse des liens.</string>
+    <string name="cache_scan_result_deletion_warning">Fichier reçu par partage : supprimez-le ou isolez-le vous-même.</string>
+    <string name="see_notifications">Consultez les notifications pour traiter le fichier détecté.</string>
 </resources>

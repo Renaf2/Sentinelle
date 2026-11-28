@@ -10,5 +10,7 @@ fun main() {
     check("fichier vide ignoré", AndroidHashList.merge(emptyList(),
         listOf("e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855")).isEmpty())
     check("les plus anciennes partent", AndroidHashList.merge(listOf(a, b), listOf(c), 2).toList() == listOf(b, c))
+    check("rapport de réception", AndroidHashList.report(listOf(a), listOf(a, b, "", b), setOf(a, b)) ==
+        "4 entrées reçues, 2 empreintes valides, 1 nouvelles, 2 au total")
     println("échecs : $failures")
 }

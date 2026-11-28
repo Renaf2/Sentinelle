@@ -92,4 +92,10 @@
     <string name="link_scanner_notification_description">Used to show link scanning information.</string>
     <string name="cache_scan_result_deletion_warning">Since this was a share scan you should manually remove or quarantine the file!</string>
     <string name="see_notifications">Please see Notifications to manage the infected file.</string>
+    <string name="detection_file">File: %1$s</string>
+    <string name="detection_hash">Fingerprint: %1$s</string>
+    <string name="detection_domain">Domain: %1$s</string>
+    <string name="scan_done_instant">Scan completed in less than a second.</string>
+    <string name="scan_done_seconds">Scan completed in %1$s seconds.</string>
+    <string name="scan_speed_note">Note: scan speed can be wrong in share scans.</string>
 </resources>

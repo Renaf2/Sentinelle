@@ -1,4 +1,4 @@
-# Sentinelle 0.12.1
+# Sentinelle 0.13
 
 Fork modifié de Hypatia (MaintainTeam), branche `stable`, commit c0f9897 (17/05/2026), version 3.18.
 Modifié le 26/11/2026. Licence AGPL-3.0 (fichier LICENSE) : si vous distribuez l'application, publiez le code source.
@@ -12,6 +12,12 @@ Les crédits et licences des bases de signatures sont dans README.md.
 
 Au premier lancement : bouton « Mettre à jour la base ». Activez le scanner en temps réel
 pour analyser les nouveaux fichiers et applications, et le scanner de liens pour les sites malveillants.
+
+## 0.13
+- Alertes de détection et textes restés en anglais traduits et épurés ; l'empreinte complète est montrée avant une recherche VirusTotal
+- Corrigé : un chemin contenant « in » entouré d'espaces était tronqué dans l'alerte
+- Une analyse très rapide n'affiche plus « 0 secondes @ 0Mo/s »
+- Le journal technique indique combien d'empreintes MalwareBazaar a réellement envoyées
 
 ## 0.12.1
 - Corrigé : « Journal technique » semblait sans effet (il s'affichait sous la page, hors de l'écran) ;
