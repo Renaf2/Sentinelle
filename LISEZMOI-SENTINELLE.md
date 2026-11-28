@@ -1,4 +1,4 @@
-# Sentinelle 0.9.1
+# Sentinelle 0.12
 
 Fork modifié de Hypatia (MaintainTeam), branche `stable`, commit c0f9897 (17/05/2026), version 3.18.
 Modifié le 26/11/2026. Licence AGPL-3.0 (fichier LICENSE) : si vous distribuez l'application, publiez le code source.
@@ -12,6 +12,18 @@ Les crédits et licences des bases de signatures sont dans README.md.
 
 Au premier lancement : bouton « Mettre à jour la base ». Activez le scanner en temps réel
 pour analyser les nouveaux fichiers et applications, et le scanner de liens pour les sites malveillants.
+
+## 0.12 : simplification
+- Générateur et « Base complémentaire » (0.10) retirés : peu utiles face à « Ma base Android »
+- Empreintes d'échantillons de logiciels espions Android (Echap, CC BY 4.0) intégrées à l'application,
+  actualisées avec chaque version. Comme le reste de l'analyse, elles agissent si la base principale est
+  installée
+
+## 0.11 : ma base Android
+- Réglages > « Ma base Android » : avec une Auth-Key gratuite (https://auth.abuse.ch), reçoit jusqu'aux
+  1000 derniers APK référencés par MalwareBazaar et les accumule sur le téléphone. Usage personnel et non
+  commercial ; rien n'est republié ; la clé n'est jamais dans le code. N'agit que si la base principale
+  est installée. Désactiver efface les empreintes reçues
 
 ## 0.9.1 : un interrupteur par fonction
 - Réglages : « Alerte logiciel espion » et « Alerte installation à risque » (actives par défaut ; elles

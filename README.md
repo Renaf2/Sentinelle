@@ -3,7 +3,7 @@
 Application Android de protection, libre et non commerciale, dérivée de
 [Hypatia](https://github.com/MaintainTeam/Hypatia) (MaintainTeam, d'après Divested Computing Group).
 
-**Version 0.9.1, en cours de test.** Aucune application ne garantit de détecter toutes les menaces.
+**Version 0.12, en cours de test.** Aucune application ne garantit de détecter toutes les menaces.
 
 ## Fonctions
 - Analyse des fichiers et applications par empreintes de menaces connues
@@ -18,6 +18,11 @@ Application Android de protection, libre et non commerciale, dérivée de
 - Les nouvelles menaces peuvent passer inaperçues.
 
 Détails et historique : [LISEZMOI-SENTINELLE.md](LISEZMOI-SENTINELLE.md).
+
+## Base Android personnelle
+Chaque utilisateur peut ajouter les menaces Android récentes de
+[MalwareBazaar](https://bazaar.abuse.ch) (abuse.ch) avec sa propre clé, selon leurs
+[conditions](https://abuse.ch/terms-of-use/).
 
 ## Compilation
 Ouvrir le dossier dans Android Studio, puis lancer l'application.
