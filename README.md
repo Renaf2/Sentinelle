@@ -3,7 +3,7 @@
 Application Android de protection, libre et non commerciale, dérivée de
 [Hypatia](https://github.com/MaintainTeam/Hypatia) (MaintainTeam, d'après Divested Computing Group).
 
-**Version 0.12, en cours de test.** Aucune application ne garantit de détecter toutes les menaces.
+**Version 0.12.1, en cours de test.** Aucune application ne garantit de détecter toutes les menaces.
 
 ## Fonctions
 - Analyse des fichiers et applications par empreintes de menaces connues
